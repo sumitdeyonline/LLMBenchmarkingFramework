@@ -1,0 +1,32 @@
+[
+    {
+        "model": "gpt-5.4",
+        "avg_latency": 8.16383687655131,
+        "avg_cost": 0.01248,
+        "avg_quality": 9.666666666666666
+    },
+    {
+        "model": "gpt-5.1",
+        "avg_latency": 6.7419891357421875,
+        "avg_cost": 0.00661,
+        "avg_quality": 9.666666666666666
+    },
+    {
+        "model": "gpt-5",
+        "avg_latency": 22.249204397201538,
+        "avg_cost": 0.010036666666666666,
+        "avg_quality": 9.333333333333334
+    },
+    {
+        "model": "llama-3.3-70b-versatile",
+        "avg_latency": 1.645692269007365,
+        "avg_cost": 0.000944,
+        "avg_quality": 9.333333333333334
+    },
+    {
+        "model": "llama-3.1-8b-instant",
+        "avg_latency": 0.8600096702575684,
+        "avg_cost": 9.073333333333335e-05,
+        "avg_quality": 9.0
+    }
+]

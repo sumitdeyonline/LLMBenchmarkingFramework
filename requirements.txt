@@ -1,0 +1,7 @@
+openai
+requests
+rich
+dotenv
+groq
+streamlit
+

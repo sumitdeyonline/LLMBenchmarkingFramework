@@ -1,0 +1,20 @@
+[
+    {
+        "model": "gpt-4o-mini",
+        "avg_latency": 0.9250109990437826,
+        "avg_cost": 3.18e-05,
+        "avg_quality": 7.933333333333334
+    },
+    {
+        "model": "gpt-5",
+        "avg_latency": 1.2507220109303792,
+        "avg_cost": 0.0008066666666666668,
+        "avg_quality": 8.926666666666668
+    },
+    {
+        "model": "mistral-7b",
+        "avg_latency": 1.982505242029826,
+        "avg_cost": 0.0,
+        "avg_quality": 7.633333333333333
+    }
+]
